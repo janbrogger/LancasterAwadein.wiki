@@ -42,3 +42,6 @@
 
 ## Install Java Extensions Pack for Visual Studio Code
 `code --install-extension  vscjava.vscode-java-pack`
+
+## Start Visual Studio Code
+`code ~/LancasterAwadein`
